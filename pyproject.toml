@@ -1,0 +1,5 @@
+[project]
+name = "retree-lab"
+version = "0.1.0"
+description = "Simulation of ReTree: reusing target-scored branches in speculative decoding (arXiv:2612.26034)"
+requires-python = ">=3.9"
